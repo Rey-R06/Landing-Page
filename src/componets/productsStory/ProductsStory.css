@@ -1,0 +1,122 @@
+.products-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+/* 🔁 Lados invertidos (desktop) */
+.story-images {
+  order: 1;
+}
+
+.story-text {
+  order: 2;
+}
+
+/* 🖼️ IMÁGENES (overlap desktop) */
+.story-images {
+  position: relative;
+  width: 100%;
+  height: 420px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-images img {
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+/* Imagen principal */
+.story-images img:first-child {
+  width: 40%;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Imagen detrás */
+.story-images img:last-child {
+  width: 35%;
+  position: absolute;
+  top: 70px;
+  left: 120px;
+  z-index: 1;
+  opacity: 0.95;
+}
+
+/* ✍️ TEXTO */
+.story-text h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.story-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.story-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.9rem 2rem;
+  border-radius: 999px;
+
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover elegante */
+.story-btn:hover {
+  background: var(--color-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .products-story {
+    grid-template-columns: 1fr;
+    padding: 3rem 1.5rem;
+  }
+
+  /* En móvil: texto arriba, imágenes abajo */
+  .story-text {
+    order: 1;
+    text-align: center;
+  }
+
+  .story-images {
+    order: 2;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .story-images img {
+    position: static;
+    width: 100%;
+  }
+
+  .story-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .story-text p {
+    font-size: 1rem;
+  }
+}

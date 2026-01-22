@@ -1,0 +1,30 @@
+:root {
+  /* 🎨 Brand colors */
+  --color-primary: #25d366;      /* WhatsApp green */
+  --color-primary-hover: #1ebe5d;
+
+  --color-secondary: #2563eb;    /* Blue accent */
+
+  /* 🖤 Text colors */
+  --color-text-primary: #1f2937;
+  --color-text-secondary: #6b7280;
+
+  /* 🧾 Backgrounds */
+  --color-bg-main: #ffffff;
+  --color-bg-section: #f9fafb;
+  --color-bg-card: #ffffff;
+
+  /* 🧱 Borders */
+  --color-border: #e5e7eb;
+
+  /* ✨ UI */
+  --border-radius-sm: 6px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+
+  /* 🔠 Typography */
+  --font-main: 'Inter', system-ui, sans-serif;
+
+  /* ⏱ Transitions */
+  --transition-fast: 0.2s ease;
+}
